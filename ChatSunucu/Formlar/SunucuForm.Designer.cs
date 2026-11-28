@@ -117,8 +117,6 @@ partial class SunucuForm
         // chkYerelAg
         //
         chkYerelAg.AutoSize = true;
-        chkYerelAg.Checked = true;
-        chkYerelAg.CheckState = CheckState.Checked;
         chkYerelAg.Location = new Point(146, 19);
         chkYerelAg.Name = "chkYerelAg";
         chkYerelAg.Size = new Size(215, 19);
